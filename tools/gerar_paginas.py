@@ -300,6 +300,43 @@ SERVICOS = [
 
 ARTIGOS = [
     {
+        "slug": "dor-na-panturrilha-corrida",
+        "data": "2026-11-30",
+        "temas": ["corrida", "prevencao"],
+        "foto": ("foto-corrida-poca", "Corredor pisando em poça na rua", "50% 50%"),
+        "title": "Dor na panturrilha na corrida: fisgada, cãibra ou cansaço?",
+        "desc": "Panturrilha doendo na corrida ou no Hyrox? Veja como diferenciar cansaço, cãibra e fisgada, o que fazer nos primeiros dias e quando procurar avaliação.",
+        "h1": "Dor na panturrilha na corrida: fisgada, cãibra ou cansaço?",
+        "lead": "Se a sua panturrilha reclamou no treino de corrida ou no Hyrox, eu te ajudo a entender o tipo de dor e o que fazer com ela antes de voltar a correr.",
+        "servico": "fisioterapia-lesoes-musculares-campinas",
+        "corpo": """<h2>Por que a panturrilha trabalha tanto</h2>
+<p>A cada passada a panturrilha segura o seu peso e empurra o corpo para a frente. No Hyrox ela ainda trabalha no sled, no afundo e nos saltos, e chega na corrida já cansada. Quando o volume sobe rápido, você muda de tênis ou volta a fazer tiros e subidas, ela é uma das primeiras a reclamar.</p>
+<h2>Três dores diferentes</h2>
+<ul>
+<li><strong>Cansaço e dor tardia:</strong> aparece um ou dois dias depois do treino, nas duas pernas, e melhora com movimento leve.</li>
+<li><strong>Cãibra:</strong> a panturrilha trava e endurece de repente, e costuma aliviar alongando e esperando alguns minutos.</li>
+<li><strong>Fisgada:</strong> uma dor súbita e localizada, como uma pedrada ou um puxão, que faz você parar ou mancar. Esse é o sinal de que pode ter havido uma lesão no músculo.</li>
+</ul>
+<h2>Se sentiu uma fisgada</h2>
+<p>O meu conselho é parar o treino naquele dia, mesmo que a dor pareça pequena. Insistir costuma piorar. Nos primeiros dias, mantenha o movimento que não dói, como caminhar do jeito que der, e evite correr, saltar e subir na ponta do pé com carga até entender o que aconteceu.</p>
+<h2>O que costuma estar por trás</h2>
+<ul>
+<li>Volume ou intensidade de corrida que subiu de uma semana para a outra.</li>
+<li>Muitas subidas, tiros ou saltos em pouco tempo.</li>
+<li>Troca de tênis ou de piso sem adaptação.</li>
+<li>Pouca força de panturrilha para o tanto que você corre.</li>
+</ul>
+<h2>Quando vale procurar avaliação</h2>
+<ul>
+<li>Você sentiu uma fisgada e está mancando.</li>
+<li>Não consegue ficar na ponta do pé de um lado só.</li>
+<li>Apareceu roxo na perna nos dias seguintes.</li>
+<li>A dor volta toda vez que você tenta correr.</li>
+</ul>
+<p>Na avaliação eu vejo o que aconteceu com o músculo e monto o caminho de volta à corrida, com força de panturrilha e aumento de carga aos poucos. Veja também como funciona a <a href="/fisioterapia-para-corredores-campinas/">fisioterapia para corredores</a>.</p>
+<p>Se a panturrilha ficou inchada, quente e vermelha sem você ter se machucado, principalmente depois de viagem longa, cirurgia ou muito tempo parado, procure um médico no mesmo dia. Se sentiu um estalo atrás do tornozelo e não consegue andar direito, procure atendimento médico também.</p>""",
+    },
+    {
         "slug": "dor-no-ombro-crossfit",
         "temas": ["crossfit", "prevencao"],
         "foto": ("foto-overhead", "Atleta com barra acima da cabeça", "50% 22%"),
