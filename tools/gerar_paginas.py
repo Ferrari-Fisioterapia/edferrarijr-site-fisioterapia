@@ -342,6 +342,118 @@ ARTIGOS = [
 <p>Na avaliação, eu olho o punho, mas também o ombro, a coluna e o seu agachamento, para entender de onde vem a sobrecarga e o que ajustar no treino.</p>""",
     },
     {
+        "slug": "entorse-de-tornozelo-crossfit",
+        "data": "2026-11-02",
+        "temas": ["crossfit", "hyrox", "prevencao"],
+        "foto": ("foto-afundo", "Atleta fazendo afundo no treino", "50% 50%"),
+        "title": "Entorse de tornozelo no CrossFit: quando voltar ao WOD",
+        "desc": "Torceu o tornozelo no box? Veja o que fazer nos primeiros dias, quando ir ao médico, como voltar ao WOD e como o equilíbrio ajuda a evitar a próxima.",
+        "h1": "Entorse de tornozelo no CrossFit: quando e como voltar ao WOD",
+        "lead": "Torcer o tornozelo num box jump, num double under ou na corrida do WOD é comum. O que define se ela vai se repetir é como você volta a treinar, não só a torção em si.",
+        "servico": "fisioterapia-joelho-tornozelo-campinas",
+        "corpo": """<h2>O que acontece na entorse</h2>
+<p>Na entorse mais comum, o pé vira para dentro e os ligamentos da parte de fora do tornozelo são esticados além do limite. Ela pode ir de um estiramento leve a uma ruptura do ligamento. No CrossFit e no Hyrox, aparece em saltos, aterrissagens, corrida e na troca rápida de estações.</p>
+<h2>Nos primeiros dias</h2>
+<ul>
+<li>Proteja o tornozelo e evite o que provoca dor forte, sem imobilizar por conta própria por muito tempo.</li>
+<li>Mantenha o pé elevado quando estiver parado se houver inchaço.</li>
+<li>Movimente o tornozelo dentro do que for confortável e treine o resto do corpo com adaptações.</li>
+</ul>
+<h2>Quando procurar um médico</h2>
+<ul>
+<li>Você não consegue apoiar o pé e dar alguns passos logo depois da torção.</li>
+<li>Há dor forte ao apertar o osso, deformidade ou inchaço muito grande.</li>
+<li>Formigamento, pé frio ou dor que piora muito nas horas seguintes.</li>
+</ul>
+<h2>Quando voltar ao WOD</h2>
+<p>Não existe um prazo único: depende do grau da lesão e de como o tornozelo responde. Antes de voltar a saltar e correr no WOD, ele precisa aguentar o que o treino exige. Na prática, eu observo alguns pontos:</p>
+<ul>
+<li>Caminhar e subir escadas sem mancar e sem dor.</li>
+<li>Equilíbrio em uma perna parecido com o do lado sem lesão.</li>
+<li>Força para subir na ponta do pé várias vezes seguidas.</li>
+<li>Pular e aterrissar com controle, primeiro com as duas pernas e depois com uma.</li>
+</ul>
+<p>A volta é em etapas: primeiro levantamentos e remo, depois corrida leve, por último saltos e double unders.</p>
+<h2>Por que o equilíbrio ajuda a evitar a próxima entorse</h2>
+<p>Quem já torceu o tornozelo tem mais chance de torcer de novo. Um estudo com atletas que tinham acabado de ter uma entorse comparou o tratamento habitual com o mesmo tratamento mais oito semanas de exercícios de equilíbrio feitos em casa. Em um ano, 22% do grupo que fez os exercícios teve uma nova entorse, contra 33% do outro grupo (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2714677/" rel="noopener" target="_blank">Hupperets e colaboradores, BMJ, 2009</a>). Ou seja, o treino de equilíbrio depois da lesão ajuda a reduzir a recaída.</p>
+<h2>Como a fisioterapia ajuda</h2>
+<p>Na avaliação eu vejo a gravidade, a mobilidade, a força e o equilíbrio do tornozelo, e monto a volta ao treino de acordo com o que você faz no box. O objetivo é voltar a saltar e correr com confiança e diminuir a chance de uma nova torção.</p>""",
+    },
+    {
+        "slug": "canelite-corrida-hyrox",
+        "data": "2026-10-26",
+        "temas": ["corrida", "hyrox", "prevencao"],
+        "foto": ("foto-corrida", "Corredor em treino na rua", "50% 50%"),
+        "title": "Canelite na corrida e no Hyrox: quando a dor pede avaliação",
+        "desc": "Dor na canela ao correr? Veja o que é a canelite, por que aparece em quem corre e faz Hyrox, sinais de alerta e quando procurar fisioterapia em Campinas.",
+        "h1": "Canelite na corrida e no Hyrox: quando a dor na canela pede avaliação",
+        "lead": "Canelite é o nome popular da dor na parte de dentro da canela de quem corre. Na maioria das vezes ela é sinal de que a carga subiu mais rápido do que o osso e os músculos conseguiram acompanhar. Alguns sinais, porém, pedem avaliação antes do próximo treino.",
+        "servico": "fisioterapia-joelho-tornozelo-campinas",
+        "corpo": """<h2>O que é canelite</h2>
+<p>O nome técnico mais usado é síndrome do estresse tibial medial. É uma dor ao longo da borda de dentro da tíbia, o osso da canela, que aparece com a corrida e com saltos. Ela vem da sobrecarga repetida sobre o osso e sobre os músculos que se prendem nele.</p>
+<h2>Por que aparece em quem corre e faz Hyrox</h2>
+<p>A canela recebe impacto a cada passada. No Hyrox, além da corrida entre as estações, entram burpee broad jumps, afundos e muito tempo em pé com carga. A dor costuma surgir quando várias coisas mudam juntas:</p>
+<ul>
+<li>Aumento rápido de quilometragem, de tiros ou de dias de corrida.</li>
+<li>Volta aos treinos depois de uma pausa, no ritmo de antes.</li>
+<li>Troca de tênis ou de piso, como sair da esteira para o asfalto.</li>
+<li>Pouca força de panturrilha e de quadril para absorver o impacto.</li>
+<li>Pouco descanso entre sessões de corrida e de saltos.</li>
+</ul>
+<h2>Como saber se é só canelite</h2>
+<p>Na canelite típica, a dor ocupa uma faixa mais longa da canela, aparece no começo do treino, pode aliviar no meio e volta depois. Já alguns sinais pedem uma avaliação antes de continuar correndo:</p>
+<ul>
+<li>A dor fica em um ponto pequeno, que dói muito quando você aperta o osso.</li>
+<li>Dói para caminhar, em repouso ou à noite.</li>
+<li>A dor piora a cada treino, mesmo com menos volume.</li>
+<li>Aparece sempre depois de um mesmo tempo de corrida, com sensação de pressão, dormência ou fraqueza no pé, e some quando você para.</li>
+</ul>
+<p>Esses sinais podem indicar outra condição, como fratura por estresse ou síndrome compartimental, que precisam de diagnóstico médico. Nesses casos, procure um médico.</p>
+<h2>O que fazer enquanto isso</h2>
+<p>Reduza o volume e a intensidade da corrida e dos saltos em vez de insistir com dor. Atividades de menor impacto, como bike ou remo, costumam ajudar a manter o condicionamento. Se a dor não melhora em poucos dias de ajuste, uma avaliação mostra o que está sobrecarregando a canela e como voltar ao volume de antes de forma gradual.</p>
+<h2>Como a fisioterapia ajuda</h2>
+<p>Na avaliação eu olho a sua rotina de treino, a forma como você corre e a força de panturrilha, pé e quadril. A partir disso, ajustamos a carga, fortalecemos o que está falhando e planejamos a volta à corrida e às estações do Hyrox em etapas.</p>""",
+    },
+    {
+        "slug": "dor-lombar-crossfit-hyrox",
+        "title": "Dor lombar no CrossFit e Hyrox: quando investigar",
+        "desc": "Dor lombar é comum em CrossFit e Hyrox. Veja causas frequentes, sinais de alerta e quando procurar um fisioterapeuta em Campinas.",
+        "h1": "Dor lombar no CrossFit e Hyrox: quando investigar",
+        "lead": "Dor lombar é uma das queixas mais comuns de quem treina com carga. Em muitos casos ela tem relação com volume, técnica e cansaço, e não com uma lesão grave, mas alguns sinais pedem avaliação.",
+        "servico": "fisioterapia-coluna-campinas",
+        "corpo": """<h2>Dor lombar no CrossFit é normal?</h2>
+<p>Uma sensação leve de trabalho na lombar depois de um levantamento terra pesado pode acontecer. Dor que atrapalha o treino, piora a cada série ou continua no dia seguinte não deve ser tratada como parte do esporte: vale entender a causa antes que ela limite o seu treino.</p>
+<h2>Por que a lombar sofre no CrossFit e no Hyrox</h2>
+<ul>
+<li>Levantamento terra, clean e snatch quando a técnica se perde com o cansaço e a coluna sai da posição.</li>
+<li>Muitas repetições de burpees, kettlebell swing e remo, que pedem o tronco o tempo todo.</li>
+<li>Cargas carregadas, como farmer's carry e sandbag, e o sled, que exigem um tronco firme por muito tempo.</li>
+<li>Aumento rápido de volume, pouca recuperação e noites mal dormidas.</li>
+<li>Pouca mobilidade de quadril e de coluna torácica, que faz a lombar compensar.</li>
+<li>Fraqueza de glúteos e dos músculos do tronco.</li>
+</ul>
+<h2>O que observar no seu treino</h2>
+<ul>
+<li>Em qual movimento a dor aparece e se é no começo do treino ou só depois de cansar.</li>
+<li>Se você mudou volume, carga ou frequência nas últimas semanas.</li>
+<li>Se a sua técnica muda quando o cansaço chega. Gravar uma série ajuda a perceber.</li>
+</ul>
+<h2>Sinais de que vale uma avaliação</h2>
+<ul>
+<li>A dor dura mais de uma ou duas semanas.</li>
+<li>Piora a cada treino ou atrapalha tarefas do dia a dia, como sentar, levantar da cama ou dirigir.</li>
+<li>Desce para a perna, com formigamento ou sensação de fraqueza.</li>
+<li>Acorda você à noite.</li>
+<li>Volta sempre no mesmo movimento.</li>
+</ul>
+<h2>Quando procurar atendimento médico</h2>
+<p>Procure um médico se a dor começou depois de uma queda ou trauma, se há perda de força na perna, formigamento na região genital, alteração para urinar ou evacuar, febre ou dor intensa e constante que não melhora com repouso.</p>
+<h2>O que pode ajudar enquanto isso</h2>
+<p>Reduza a carga e o volume dos movimentos que provocam a dor e mantenha o resto do treino, usando variações que não pioram os sintomas. Revise a técnica antes de aumentar o peso, aumente o volume aos poucos e cuide do sono e da recuperação. Fortalecer glúteos, posteriores de coxa e tronco faz parte da reabilitação de muitos praticantes. A avaliação mostra o que está limitando o seu movimento e como ajustar o treino, sem parar tudo quando não for necessário.</p>
+<h2>Como voltar ao treino com critério</h2>
+<p>Quando a dor diminui, retome por etapas: primeiro os movimentos leves e sem dor, depois cargas moderadas e só então a intensidade de competição ou de WOD. Se a dor voltar em algum degrau, volte um passo e peça orientação. Voltar com pressa é uma das formas mais comuns de a dor se repetir.</p>""",
+    },
+    {
         "slug": "dor-no-ombro-crossfit",
         "temas": ["crossfit", "prevencao"],
         "foto": ("foto-overhead", "Atleta com barra acima da cabeça", "50% 22%"),
