@@ -912,6 +912,35 @@ ARTIGOS = [
 <p>Se o ombro, a lombar ou o joelho reclamam a cada sessão, procure avaliação antes de somar peso. Leia também <a href="/blog/athx-parceiro-oficial-crossfit-o-que-muda-para-quem-treina/">ATHX é parceiro oficial do CrossFit: o que muda para quem treina</a>.</p>
 <p>Este texto é um resumo independente do que consta nas páginas oficiais do ATHX e do CrossFit e não tem vínculo com as organizações. Confira sempre datas e regras nos sites oficiais. Conteúdo educativo, que não substitui avaliação profissional.</p>""",
     },
+    {
+        "slug": "athx-the-twenty-2027-como-se-preparar-para-uma-serie-por-convite",
+        "data": "2026-12-01",
+        "temas": ["athx", "radar", "prevencao"],
+        "foto": ("foto-overhead", "Atleta com a barra acima da cabeça durante treino", "50% 40%"),
+        "title": "ATHX The Twenty 2027: como se preparar para uma série por convite sem se lesionar",
+        "desc": "O ATHX anunciou The Twenty, série de elite por convite para 2027. Veja o que o site oficial informa e como organizar a preparação sem sobrecarregar ombros, lombar e joelhos.",
+        "h1": "ATHX The Twenty 2027: como se preparar para uma série por convite sem se lesionar",
+        "lead": "O ATHX anunciou uma série de elite por convite para 2027. Mesmo que você nunca dispute uma, o jeito de se preparar para um calendário curto e exigente serve para qualquer atleta amador.",
+        "servico": "fisioterapia-esportiva-campinas",
+        "corpo": """<h2>O que o ATHX informa</h2>
+<p>Segundo o <a href="https://athxgames.com/posts/blogthe-twenty-athx-elite-2027" rel="noopener" target="_blank">site oficial do ATHX</a>, The Twenty é uma série de elite por convite para 2027, com quatro eventos e uma final em Londres. Os 20 melhores homens e as 20 melhores mulheres da categoria PRO Individual na final de 2026, em Lisboa, recebem os primeiros convites. Datas, nomes e resultados ainda dependem de divulgação oficial.</p>
+<h2>O que um calendário curto cobra do corpo</h2>
+<p>Poucos eventos por ano significam picos de esforço bem definidos. Preparar um pico exige distribuir o trabalho, e não empilhar tudo nas últimas semanas:</p>
+<ul>
+<li><strong>Ombros:</strong> volume acima da cabeça cresce aos poucos, com técnica antes de carga.</li>
+<li><strong>Lombar:</strong> o tronco cansado nas transições é o ponto mais vulnerável.</li>
+<li><strong>Joelhos e quadris:</strong> corrida e agachamento em sequência pedem semanas leves bem marcadas.</li>
+</ul>
+<h2>Como aplicar no seu planejamento</h2>
+<ul>
+<li>Defina a competição-alvo e trabalhe de trás para frente em blocos de quatro semanas.</li>
+<li>Reserve uma semana leve ao fim de cada bloco, sem negociar.</li>
+<li>Repita os mesmos treinos de referência para comparar e perceber cedo quando algo não responde.</li>
+</ul>
+<h2>Quando procurar avaliação</h2>
+<p>Se o ombro, a lombar ou o joelho reclamam a cada sessão, procure avaliação antes de somar carga. Leia também <a href="/blog/athx-world-finals-lisboa-2026-o-que-copiar-na-preparacao/">ATHX World Finals em Lisboa: o que copiar na preparação</a>.</p>
+<p>Este texto é um resumo independente do que consta nas páginas oficiais do ATHX e não tem vínculo com a organização. Confira sempre datas e regras no site oficial. Conteúdo educativo, que não substitui avaliação profissional.</p>""",
+    },
 ]
 
 # ---------------------------------------------------------------- templates
