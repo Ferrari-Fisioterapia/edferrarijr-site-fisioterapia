@@ -300,6 +300,44 @@ SERVICOS = [
 
 ARTIGOS = [
     {
+        "slug": "dor-no-joelho-crossfit",
+        "data": "2026-12-07",
+        "temas": ["crossfit", "hyrox", "prevencao"],
+        "foto": ("foto-afundo", "Atleta fazendo afundo com carga", "50% 40%"),
+        "title": "Dor no joelho no CrossFit e no Hyrox: o que eu olho primeiro",
+        "desc": "Joelho doendo no agachamento, no box jump ou no afundo? Veja o que costuma estar por trás no CrossFit e no Hyrox, o que ajustar e quando buscar avaliação.",
+        "h1": "Dor no joelho no CrossFit e no Hyrox: o que eu olho primeiro",
+        "lead": "Se o seu joelho reclama no agachamento, no box jump, no wall ball ou no afundo com sandbag, eu te conto o que eu olho primeiro no consultório e o que você pode ajustar no treino.",
+        "servico": "fisioterapia-joelho-tornozelo-campinas",
+        "corpo": """<h2>O joelho quase nunca é o culpado sozinho</h2>
+<p>CrossFit e Hyrox não estragam o seu joelho. O que costuma acontecer é o joelho receber mais carga do que está preparado para aguentar naquele momento. Agachamento, wall ball, thruster, box jump, afundo com sandbag e corrida entre as estações pedem muito da frente da coxa e do joelho, e quando o volume sobe rápido, ele é um dos primeiros a avisar.</p>
+<h2>As dores que eu mais vejo</h2>
+<ul>
+<li><strong>Dor na frente do joelho, em volta da patela:</strong> piora para descer escada, agachar fundo ou ficar muito tempo sentado.</li>
+<li><strong>Dor logo abaixo da patela:</strong> aparece em saltos, box jump e double under, e costuma vir do tendão que liga a patela à canela.</li>
+<li><strong>Dor na lateral de fora do joelho:</strong> mais comum em quem corre bastante entre as estações.</li>
+<li><strong>Dor com estalo, travamento ou inchaço:</strong> essa merece avaliação antes de voltar a treinar pesado.</li>
+</ul>
+<h2>O que eu olho primeiro na avaliação</h2>
+<ul>
+<li>Quanto o seu volume de agachamento, saltos e corrida mudou nas últimas semanas.</li>
+<li>Como o joelho se comporta no agachamento e na aterrissagem: se ele cai para dentro, se o calcanhar sai do chão.</li>
+<li>A força do quadril e da coxa, que seguram o joelho no lugar quando você cansa.</li>
+<li>A mobilidade do tornozelo, porque um tornozelo travado empurra o trabalho para o joelho.</li>
+</ul>
+<h2>O que você pode ajustar enquanto isso</h2>
+<p>O meu conselho é não parar tudo, e sim tirar o excesso. Diminua por alguns dias o volume do que dói, troque box jump por step up, use uma caixa como referência de profundidade no agachamento com carga e mantenha o resto do treino. No afundo e na aterrissagem, deixe o joelho apontando para a ponta do pé. Se a dor aumenta a cada repetição, pare aquele movimento no dia.</p>
+<h2>Quando vale procurar avaliação</h2>
+<ul>
+<li>A dor passa de duas semanas mesmo reduzindo o treino.</li>
+<li>O joelho incha, trava ou falseia.</li>
+<li>Dói para descer escada ou à noite.</li>
+<li>A dor muda o jeito que você corre ou agacha.</li>
+</ul>
+<p>Na avaliação eu testo força, movimento e o seu treino antes de falar em tratamento, para entender de onde vem a dor e o que dá para manter. Veja também como funciona a <a href="/fisioterapia-crossfit-campinas/">fisioterapia para quem faz CrossFit</a> e para <a href="/fisioterapia-hyrox-campinas/">quem faz Hyrox</a>.</p>
+<p>Se a dor começou com uma torção, um estalo forte ou o joelho inchou logo em seguida, procure um médico antes de voltar a treinar.</p>""",
+    },
+    {
         "slug": "dor-na-panturrilha-corrida",
         "data": "2026-11-30",
         "temas": ["corrida", "prevencao"],
