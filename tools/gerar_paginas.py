@@ -300,6 +300,43 @@ SERVICOS = [
 
 ARTIGOS = [
     {
+        "slug": "dor-no-tendao-de-aquiles",
+        "data": "2026-12-14",
+        "temas": ["corrida", "hyrox", "crossfit", "prevencao"],
+        "foto": ("foto-corrida-laranja", "Corredor na rua durante treino", "50% 50%"),
+        "title": "Dor no tendão de Aquiles no treino: o que eu olho primeiro",
+        "desc": "Dor atrás do calcanhar na corrida, no Hyrox ou no double under? Veja o que costuma estar por trás, o que ajustar no treino e quando buscar avaliação.",
+        "h1": "Dor no tendão de Aquiles no treino: o que eu olho primeiro",
+        "lead": "Se a parte de trás do seu calcanhar dói nos primeiros minutos de corrida, no double under ou no box jump, eu te conto o que eu olho primeiro no consultório e o que dá para ajustar no treino.",
+        "servico": "fisioterapia-joelho-tornozelo-campinas",
+        "corpo": """<h2>Por que o tendão de Aquiles dói no treino</h2>
+<p>O tendão de Aquiles liga a panturrilha ao calcanhar e recebe carga em cada passada, cada salto e cada empurrada. Na maioria das vezes que eu atendo, ele dói porque recebeu mais trabalho do que estava preparado para aguentar: o volume de corrida subiu rápido, entraram muitos saltos na mesma semana ou você voltou de uma pausa direto no ritmo de antes.</p>
+<h2>Como essa dor costuma aparecer</h2>
+<ul>
+<li><strong>Dor e rigidez nos primeiros minutos:</strong> o tendão reclama no começo da corrida, melhora quando aquece e volta mais forte depois do treino ou na manhã seguinte.</li>
+<li><strong>Dor no meio do tendão:</strong> alguns centímetros acima do calcanhar, às vezes com o tendão mais grosso ao toque.</li>
+<li><strong>Dor bem no ponto onde o tendão encontra o calcanhar:</strong> piora com subida, ladeira e com o tênis apertando atrás.</li>
+</ul>
+<h2>O que eu olho primeiro na avaliação</h2>
+<ul>
+<li>O que mudou no seu treino nas últimas semanas: quilometragem, ritmo, saltos, double unders, corrida no Hyrox.</li>
+<li>A força da panturrilha, testando quantas elevações de calcanhar você faz com uma perna só, comparando os dois lados.</li>
+<li>A mobilidade do tornozelo e como o pé aterrissa na corrida e no salto.</li>
+<li>O tênis e o piso: tênis gasto, troca brusca de modelo ou muito treino em ladeira.</li>
+</ul>
+<h2>O que você pode ajustar enquanto isso</h2>
+<p>O meu conselho é não parar tudo, e sim tirar o que irrita o tendão. Diminua por alguns dias os saltos, o double under e os tiros rápidos, evite correr em dias seguidos e troque parte da corrida por bike ou remo. Uma dor leve que não piora no dia seguinte costuma ser aceitável. Se a dor aumenta durante o treino ou você acorda pior, foi carga demais naquele dia.</p>
+<h2>Quando vale procurar avaliação</h2>
+<ul>
+<li>A dor passa de duas semanas mesmo reduzindo o treino.</li>
+<li>Você manca nos primeiros passos da manhã.</li>
+<li>O tendão está inchado ou mais grosso de um lado.</li>
+<li>A dor muda o jeito que você corre ou salta.</li>
+</ul>
+<p>Na avaliação eu testo força, movimento e o seu treino antes de falar em tratamento, para entender o que dá para manter e como voltar a correr e saltar aos poucos. Veja também como funciona a <a href="/fisioterapia-para-corredores-campinas/">fisioterapia para corredores</a> e para <a href="/fisioterapia-hyrox-campinas/">quem faz Hyrox</a>, e o artigo sobre <a href="/blog/dor-na-panturrilha-corrida/">dor na panturrilha na corrida</a>.</p>
+<p>Se você sentiu um estalo forte atrás do calcanhar, como se alguém tivesse chutado a sua perna, e ficou difícil apoiar o pé ou ficar na ponta dele, procure um médico no mesmo dia.</p>""",
+    },
+    {
         "slug": "dor-na-panturrilha-corrida",
         "data": "2026-11-30",
         "temas": ["corrida", "prevencao"],
