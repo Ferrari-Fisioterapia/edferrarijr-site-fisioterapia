@@ -300,6 +300,43 @@ SERVICOS = [
 
 ARTIGOS = [
     {
+        "slug": "lesao-posterior-da-coxa",
+        "data": "2026-12-21",
+        "temas": ["corrida", "hyrox", "crossfit", "prevencao"],
+        "foto": ("foto-corrida", "Corredor em treino na rua", "50% 50%"),
+        "title": "Lesão na posterior da coxa: o que fazer depois da fisgada",
+        "desc": "Sentiu uma fisgada atrás da coxa no tiro, no Hyrox ou no levantamento terra? Veja o que fazer nos primeiros dias, o que evitar e quando buscar avaliação.",
+        "h1": "Lesão na posterior da coxa: o que fazer depois da fisgada",
+        "lead": "Se você sentiu uma fisgada atrás da coxa num tiro de corrida, na transição do Hyrox ou no levantamento terra, eu te conto o que eu olho primeiro e como costuma ser o caminho de volta ao treino.",
+        "servico": "fisioterapia-lesoes-musculares-campinas",
+        "corpo": """<h2>Por que a posterior da coxa lesiona tanto</h2>
+<p>Os músculos de trás da coxa cruzam o quadril e o joelho ao mesmo tempo. Na corrida rápida eles freiam a perna no fim da passada e logo em seguida puxam o corpo para a frente, e é nesse momento de muita tensão que a fisgada costuma aparecer. Cansaço, aquecimento curto, pouca força nessa região e uma lesão anterior no mesmo lugar aumentam a chance de acontecer.</p>
+<h2>Como essa lesão costuma aparecer</h2>
+<ul>
+<li><strong>Fisgada súbita no tiro ou na aceleração:</strong> você sente uma pontada atrás da coxa e não consegue manter o ritmo.</li>
+<li><strong>Dor no alongamento pesado:</strong> no levantamento terra, no stiff ou no good morning, quando a carga ou o volume subiram.</li>
+<li><strong>Dor que começa aos poucos:</strong> um incômodo atrás da coxa que aumenta semana a semana, mais comum em quem corre muito.</li>
+</ul>
+<h2>O que eu olho primeiro na avaliação</h2>
+<ul>
+<li>Como e onde doeu: perto do glúteo, no meio da coxa ou perto do joelho.</li>
+<li>A força para dobrar o joelho e estender o quadril, comparando os dois lados.</li>
+<li>Até onde você estica a perna sem dor e como você caminha e corre.</li>
+<li>O que mudou no treino: tiros, volume de corrida, terra, saltos.</li>
+</ul>
+<h2>O que fazer nos primeiros dias</h2>
+<p>O meu conselho é parar o que provocou a fisgada, sem parar de se mexer. Caminhe dentro do que não dói, mantenha o treino de parte de cima e de core, e evite alongar com força a região machucada nos primeiros dias. Corrida rápida, tiros e levantamento terra pesado ficam de fora até a força voltar, porque voltar cedo demais é a causa mais comum de uma segunda lesão no mesmo lugar.</p>
+<h2>Quando vale procurar avaliação</h2>
+<ul>
+<li>A dor não deixa você caminhar normalmente.</li>
+<li>Apareceu roxo atrás da coxa nos dias seguintes.</li>
+<li>Você já teve lesão no mesmo lugar.</li>
+<li>Você tem prova marcada e precisa saber como treinar até lá.</li>
+</ul>
+<p>Na avaliação eu testo força e movimento para montar a volta aos tiros, ao Hyrox e ao levantamento terra com critérios, e não só pelo tempo que passou. Veja também como funciona a <a href="/fisioterapia-para-corredores-campinas/">fisioterapia para corredores</a> e para <a href="/fisioterapia-crossfit-campinas/">quem faz CrossFit</a>.</p>
+<p>Se você ouviu ou sentiu um estalo forte perto do glúteo, ficou difícil caminhar ou apareceu um roxo grande, procure um médico antes de voltar a treinar.</p>""",
+    },
+    {
         "slug": "dor-na-panturrilha-corrida",
         "data": "2026-11-30",
         "temas": ["corrida", "prevencao"],
