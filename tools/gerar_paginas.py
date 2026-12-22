@@ -941,6 +941,35 @@ ARTIGOS = [
 <p>Se o ombro, a lombar ou o joelho reclamam a cada sessão, procure avaliação antes de somar carga. Leia também <a href="/blog/athx-world-finals-lisboa-2026-o-que-copiar-na-preparacao/">ATHX World Finals em Lisboa: o que copiar na preparação</a>.</p>
 <p>Este texto é um resumo independente do que consta nas páginas oficiais do ATHX e não tem vínculo com a organização. Confira sempre datas e regras no site oficial. Conteúdo educativo, que não substitui avaliação profissional.</p>""",
     },
+    {
+        "slug": "athx-lite-solo-2027-como-estrear-sem-se-lesionar",
+        "data": "2026-12-21",
+        "temas": ["athx", "radar", "prevencao"],
+        "foto": ("foto-barra", "Atleta com a barra em treino de força", "50% 40%"),
+        "title": "ATHX LITE solo em 2027: como estrear sem se lesionar",
+        "desc": "O ATHX passa a aceitar inscrição individual na divisão LITE em 2027. Veja o que o site oficial informa e como se preparar sem sobrecarregar ombros, lombar e joelhos.",
+        "h1": "ATHX LITE solo em 2027: como estrear sem se lesionar",
+        "lead": "A divisão de entrada do ATHX, antes só para duplas, passa a aceitar atletas individuais em 2027. Quem estreia sozinho precisa de um plano, e esse plano começa muito antes da inscrição.",
+        "servico": "fisioterapia-esportiva-campinas",
+        "corpo": """<h2>O que o ATHX informa</h2>
+<p>Segundo o <a href="https://athxgames.com/posts/bloglite-solo-2027" rel="noopener" target="_blank">site oficial do ATHX</a>, a divisão LITE aceita inscrição individual em 2027, como já ocorre nas divisões ATHX e PRO. De acordo com os <a href="https://athxgames.com/movement-standards/2027" rel="noopener" target="_blank">padrões de movimento de 2027</a>, a corrida da LITE tem 2,4 km, oito voltas, contra 3 km nas divisões ATHX e PRO. Uma página antiga de um dos eventos ainda cita a LITE só para duplas, então vale conferir a regra da etapa escolhida.</p>
+<h2>Por que estrear sozinho pede planejamento</h2>
+<p>Quem vai sozinho não divide o esforço com a dupla, e a prova mistura corrida, remo e força em sequência. Os pontos que mais cobram o corpo costumam ser:</p>
+<ul>
+<li><strong>Ombros:</strong> movimentos acima da cabeça repetidos pedem técnica antes de carga.</li>
+<li><strong>Lombar:</strong> transições com o tronco cansado são o momento de maior risco.</li>
+<li><strong>Joelhos e quadris:</strong> corrida e agachamento em sequência cobram volume bem distribuído.</li>
+</ul>
+<h2>Como organizar a preparação</h2>
+<ul>
+<li>Comece cedo e divida o período em blocos de quatro semanas.</li>
+<li>Repita os mesmos treinos de referência a cada bloco para comparar.</li>
+<li>Reserve uma semana leve ao fim de cada bloco, sem negociar.</li>
+</ul>
+<h2>Quando procurar avaliação</h2>
+<p>Se o ombro, a lombar ou o joelho reclamam a cada sessão, procure avaliação antes de somar carga. Leia também <a href="/blog/athx-the-twenty-2027-como-se-preparar-para-uma-serie-por-convite/">ATHX The Twenty 2027: como se preparar sem se lesionar</a>.</p>
+<p>Este texto é um resumo independente do que consta nas páginas oficiais do ATHX e não tem vínculo com a organização. Confira sempre datas e regras no site oficial. Conteúdo educativo, que não substitui avaliação profissional.</p>""",
+    },
 ]
 
 # ---------------------------------------------------------------- templates
