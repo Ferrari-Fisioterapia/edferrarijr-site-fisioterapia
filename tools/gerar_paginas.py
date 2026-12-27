@@ -970,6 +970,35 @@ ARTIGOS = [
 <p>Se o ombro, a lombar ou o joelho reclamam a cada sessão, procure avaliação antes de somar carga. Leia também <a href="/blog/athx-the-twenty-2027-como-se-preparar-para-uma-serie-por-convite/">ATHX The Twenty 2027: como se preparar sem se lesionar</a>.</p>
 <p>Este texto é um resumo independente do que consta nas páginas oficiais do ATHX e não tem vínculo com a organização. Confira sempre datas e regras no site oficial. Conteúdo educativo, que não substitui avaliação profissional.</p>""",
     },
+    {
+        "slug": "athx-cidade-do-mexico-2027-como-se-preparar-para-viajar-e-competir",
+        "data": "2026-12-26",
+        "temas": ["athx", "radar", "prevencao"],
+        "foto": ("foto-mulher-barra", "Atleta com a barra acima da cabeça durante treino", "50% 50%"),
+        "title": "ATHX Cidade do México 2027: como se preparar para viajar e competir",
+        "desc": "O ATHX terá sua primeira etapa no México em maio de 2027. Veja o que o site oficial informa e como organizar a preparação e a viagem sem sobrecarregar lombar, quadril e ombros.",
+        "h1": "ATHX Cidade do México 2027: como se preparar para viajar e competir",
+        "lead": "A primeira etapa do ATHX no México acontece em maio de 2027, e as vagas estão acabando rápido. Quem pensa em ir precisa cuidar da preparação e do voo.",
+        "servico": "fisioterapia-esportiva-campinas",
+        "corpo": """<h2>O que o ATHX informa</h2>
+<p>Segundo o <a href="https://athxgames.com/events" rel="noopener" target="_blank">calendário oficial do ATHX</a>, a etapa da Cidade do México acontece em 15 e 16 de maio de 2027, no Centro Banamex, e é descrita como a primeira do ATHX no país. As inscrições abriram em 19 de novembro de 2026. De acordo com o ATHX, metade das vagas foi vendida no primeiro dia e o sábado esgotou, por isso o domingo foi acrescentado.</p>
+<h2>O que um voo longo faz com o corpo</h2>
+<p>Ficar sentado por horas antes de uma prova costuma deixar o corpo rígido justamente onde a prova mais cobra:</p>
+<ul>
+<li><strong>Lombar e quadril:</strong> a posição sentada prolongada encurta o movimento e aumenta a rigidez.</li>
+<li><strong>Ombros:</strong> levantamentos acima da cabeça pedem mobilidade e técnica antes de carga.</li>
+<li><strong>Joelhos e tornozelos:</strong> corrida e agachamento em sequência cobram um aquecimento completo.</li>
+</ul>
+<h2>Como organizar a preparação e a viagem</h2>
+<ul>
+<li>Trabalhe de trás para frente, com blocos de quatro semanas e uma semana leve ao fim de cada um.</li>
+<li>Chegue com pelo menos um dia de folga antes da prova e levante e caminhe a cada hora no voo.</li>
+<li>Repita os mesmos treinos de referência para comparar e perceber cedo quando algo não responde.</li>
+</ul>
+<h2>Quando procurar avaliação</h2>
+<p>Se a lombar, o quadril ou o ombro reclamam a cada sessão, procure avaliação antes de somar carga. Leia também <a href="/blog/athx-lite-solo-2027-como-estrear-sem-se-lesionar/">ATHX LITE solo em 2027: como estrear sem se lesionar</a>.</p>
+<p>Este texto é um resumo independente do que consta nas páginas oficiais do ATHX e não tem vínculo com a organização. Confira sempre datas e regras no site oficial. Conteúdo educativo, que não substitui avaliação profissional.</p>""",
+    },
 ]
 
 # ---------------------------------------------------------------- templates
