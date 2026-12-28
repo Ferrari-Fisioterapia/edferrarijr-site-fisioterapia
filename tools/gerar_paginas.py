@@ -300,6 +300,43 @@ SERVICOS = [
 
 ARTIGOS = [
     {
+        "slug": "fascite-plantar-corrida",
+        "data": "2026-12-28",
+        "temas": ["corrida", "hyrox", "crossfit", "prevencao"],
+        "foto": ("foto-corrida-poca", "Corredor pisando em poça na rua", "50% 50%"),
+        "title": "Fascite plantar na corrida: por que o calcanhar dói de manhã",
+        "desc": "Calcanhar doendo nos primeiros passos da manhã? Veja o que costuma estar por trás da fascite plantar na corrida e no treino e quando buscar avaliação.",
+        "h1": "Fascite plantar na corrida: por que o calcanhar dói de manhã",
+        "lead": "Se a sola do seu pé, perto do calcanhar, dói nos primeiros passos da manhã ou no começo da corrida, eu te conto o que eu olho primeiro no consultório e o que dá para ajustar no treino.",
+        "servico": "fisioterapia-joelho-tornozelo-campinas",
+        "corpo": """<h2>O que é a fascite plantar</h2>
+<p>A fáscia plantar é uma faixa firme que vai do calcanhar até a base dos dedos e ajuda a sustentar o arco do pé. Quando ela recebe mais carga do que está preparada para aguentar, começa a doer perto do calcanhar. Na maioria das vezes que eu atendo, a quilometragem ou o ritmo subiram rápido, entraram muitos saltos na semana, o tênis mudou ou a panturrilha está fraca e travada.</p>
+<h2>Como essa dor costuma aparecer</h2>
+<ul>
+<li><strong>Dor nos primeiros passos da manhã:</strong> o calcanhar dói ao sair da cama e melhora depois de alguns minutos andando.</li>
+<li><strong>Dor depois de ficar sentado:</strong> o mesmo acontece quando você levanta depois de muito tempo parado.</li>
+<li><strong>Dor no começo do treino:</strong> melhora quando aquece e volta mais forte depois, no fim do dia.</li>
+</ul>
+<h2>O que eu olho primeiro na avaliação</h2>
+<ul>
+<li>O que mudou no seu treino nas últimas semanas: quilometragem, ritmo, saltos, double unders, corrida no Hyrox.</li>
+<li>A força da panturrilha e dos músculos do pé, comparando os dois lados.</li>
+<li>A mobilidade do tornozelo e do dedão.</li>
+<li>O tênis, o piso e quanto tempo você passa em pé no dia a dia.</li>
+</ul>
+<h2>O que você pode ajustar enquanto isso</h2>
+<p>O meu conselho é não parar tudo, e sim tirar o que irrita o pé. Diminua por alguns dias o volume e o ritmo da corrida, troque parte dos saltos e do double under por bike ou remo e evite ficar descalço em piso duro logo cedo. Uma dor leve que não piora no dia seguinte costuma ser aceitável. Se você acorda pior depois do treino, foi carga demais naquele dia.</p>
+<h2>Quando vale procurar avaliação</h2>
+<ul>
+<li>A dor passa de duas semanas mesmo reduzindo o treino.</li>
+<li>Você manca nos primeiros passos da manhã.</li>
+<li>A dor muda o jeito que você corre ou salta.</li>
+<li>Você tem prova marcada e precisa saber como treinar até lá.</li>
+</ul>
+<p>Na avaliação eu testo força, movimento e o seu treino antes de falar em tratamento, para entender o que dá para manter e como voltar a correr e saltar aos poucos. Veja também como funciona a <a href="/fisioterapia-para-corredores-campinas/">fisioterapia para corredores</a> e para <a href="/fisioterapia-hyrox-campinas/">quem faz Hyrox</a>.</p>
+<p>Se a dor começou de repente, com um estalo na sola do pé, se o pé incha muito ou se você sente formigamento ou dormência, procure um médico antes de voltar a treinar.</p>""",
+    },
+    {
         "slug": "dor-na-panturrilha-corrida",
         "data": "2026-11-30",
         "temas": ["corrida", "prevencao"],
